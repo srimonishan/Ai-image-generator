@@ -1,0 +1,31 @@
+# Core AI/ML Libraries
+torch>=2.5.0
+torchvision>=0.18.0
+diffusers>=0.30.0
+transformers>=4.40.0
+accelerate>=0.30.0
+pillow>=10.1.0
+numpy>=1.24.3
+opencv-python>=4.8.1.78
+
+# Web UI
+streamlit>=1.32.0
+streamlit-option-menu>=0.3.12
+
+# Image Processing & Utilities
+scikit-image>=0.22.0
+imageio>=2.33.1
+
+# Content Filtering & Safety
+better-profanity>=0.7.0
+
+# Data Management
+python-dotenv>=1.0.0
+pydantic>=2.5.0
+
+# Optional GPU Optimization
+safetensors>=0.4.1
+
+# Utilities
+tqdm>=4.66.1
+requests>=2.31.0
